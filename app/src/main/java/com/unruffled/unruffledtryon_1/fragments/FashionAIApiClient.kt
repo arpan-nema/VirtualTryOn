@@ -12,7 +12,7 @@ import java.util.concurrent.TimeUnit
 
 object FashionAIApiClient {
     private const val BASE_URL = "https://api.fashn.ai/v1/" // Change to correct URL
-    private const val API_KEY="fa-vSgT65GRMdDL-D21Da0F4OMXDeflkG2uVQmF3"
+    private const val API_KEY="<API KEY>"
     private val okHttpClient = OkHttpClient.Builder()
         .connectTimeout(30, TimeUnit.SECONDS) // increase connect timeout
         .readTimeout(60, TimeUnit.SECONDS)    // increase read timeout
@@ -82,4 +82,5 @@ data class ApiGenResponse(
 data class FashionAiApiError(
     val name: String,
     val message:String
+
 )
